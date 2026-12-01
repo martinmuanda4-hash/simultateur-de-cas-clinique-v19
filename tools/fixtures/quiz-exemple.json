@@ -1,0 +1,268 @@
+{
+  "quiz": "Quiz d'exemple : paludisme, neurologie, urgences",
+  "version": 1,
+  "questions": [
+    {
+      "id": 1,
+      "theme": "Paludisme",
+      "difficulte": 1,
+      "type": "qcm",
+      "question": "Quel examen reste la référence pour confirmer un paludisme et mesurer la parasitémie ?",
+      "options": [
+        "Le test de diagnostic rapide (TDR) seul",
+        "La goutte épaisse et le frottis mince",
+        "La numération formule sanguine",
+        "La CRP"
+      ],
+      "reponse": 1,
+      "explication": "La goutte épaisse (sensibilité) et le frottis mince (espèce, parasitémie) restent la référence. Le TDR est un test d'orientation rapide, à confirmer."
+    },
+    {
+      "id": 2,
+      "theme": "Paludisme",
+      "difficulte": 2,
+      "type": "qcm",
+      "question": "Quel antipaludique injectable est recommandé en première intention dans le paludisme grave de l'adulte ?",
+      "options": [
+        "La chloroquine par voie orale",
+        "L'artésunate par voie intraveineuse",
+        "L'amoxicilline",
+        "Le paracétamol"
+      ],
+      "reponse": 1,
+      "explication": "L'artésunate IV est le traitement de première intention du paludisme grave. La quinine IV reste une alternative si l'artésunate n'est pas disponible."
+    },
+    {
+      "id": 3,
+      "theme": "Paludisme",
+      "difficulte": 2,
+      "type": "ouverte",
+      "question": "Citez des critères de gravité d'un paludisme à Plasmodium falciparum.",
+      "reponse_modele": "Troubles de la conscience ou convulsions, détresse respiratoire, collapsus circulatoire, hypoglycémie, insuffisance rénale, ictère, anémie sévère, parasitémie élevée.",
+      "points_cles": [
+        {
+          "idee": "Atteinte neurologique (trouble de conscience, convulsions)",
+          "mots_cles": [
+            "conscience",
+            "coma",
+            "convulsion",
+            "neurolog"
+          ]
+        },
+        {
+          "idee": "Hypoglycémie",
+          "mots_cles": [
+            "hypoglycemie",
+            "glycemie"
+          ]
+        },
+        {
+          "idee": "Détresse respiratoire",
+          "mots_cles": [
+            "respiratoire",
+            "dyspnee",
+            "oedeme pulmonaire"
+          ]
+        },
+        {
+          "idee": "Insuffisance rénale",
+          "mots_cles": [
+            "renale",
+            "creatinine",
+            "oligurie"
+          ]
+        },
+        {
+          "idee": "Anémie sévère ou ictère",
+          "mots_cles": [
+            "anemie",
+            "ictere"
+          ]
+        }
+      ],
+      "explication": "La présence d'un seul critère de gravité suffit à classer l'accès comme grave et à débuter un traitement injectable en urgence."
+    },
+    {
+      "id": 4,
+      "theme": "Paludisme",
+      "difficulte": 1,
+      "type": "qcm",
+      "question": "Chez un patient fébrile dont la conscience fléchit au cours d'un paludisme, quelle complication métabolique faut-il rechercher systématiquement ?",
+      "options": [
+        "Une hyperkaliémie isolée",
+        "Une hypoglycémie",
+        "Une hypercalcémie",
+        "Une hypernatrémie"
+      ],
+      "reponse": 1,
+      "explication": "L'hypoglycémie est fréquente dans le paludisme grave et peut elle-même expliquer l'altération de la conscience : on contrôle la glycémie capillaire d'emblée."
+    },
+    {
+      "id": 5,
+      "theme": "Paludisme",
+      "difficulte": 2,
+      "type": "qcm",
+      "question": "Une goutte épaisse positive à Plasmodium falciparum exclut-elle une méningite associée ?",
+      "options": [
+        "Oui, toujours",
+        "Non, une co-infection reste possible",
+        "Oui si le TDR est positif",
+        "Seulement chez l'enfant"
+      ],
+      "reponse": 1,
+      "explication": "Un paludisme n'exclut jamais une méningite bactérienne ou virale associée : devant des signes méningés, on explore aussi le LCR."
+    },
+    {
+      "id": 6,
+      "theme": "Neurologie",
+      "difficulte": 1,
+      "type": "qcm",
+      "question": "Quel signe méningé consiste en une douleur à l'extension du genou, hanche fléchie à 90° ?",
+      "options": [
+        "Le signe de Brudzinski",
+        "Le signe de Kernig",
+        "Le signe de Babinski",
+        "Le signe de Romberg"
+      ],
+      "reponse": 1,
+      "explication": "Le signe de Kernig se recherche sur le patient allongé : l'extension passive du genou, hanche fléchie, est douloureuse et limitée."
+    },
+    {
+      "id": 7,
+      "theme": "Neurologie",
+      "difficulte": 1,
+      "type": "qcm",
+      "question": "Quel score évalue l'état de conscience, de 3 à 15 ?",
+      "options": [
+        "Le score de Glasgow",
+        "Le score d'Apgar",
+        "Le score de Wells",
+        "Le score de Child-Pugh"
+      ],
+      "reponse": 0,
+      "explication": "Le score de Glasgow additionne l'ouverture des yeux, la réponse verbale et la réponse motrice."
+    },
+    {
+      "id": 8,
+      "theme": "Neurologie",
+      "difficulte": 2,
+      "type": "qcm",
+      "question": "Devant une altération de la conscience avec fièvre, que faut-il éliminer avant une ponction lombaire ?",
+      "options": [
+        "Une hypoglycémie",
+        "Un engagement cérébral ou un effet de masse (imagerie, à défaut fond d'œil)",
+        "Une anémie",
+        "Une hypokaliémie"
+      ],
+      "reponse": 1,
+      "explication": "Une ponction lombaire chez un patient avec hypertension intracrânienne ou effet de masse peut provoquer un engagement : on vérifie l'absence de contre-indication avant."
+    },
+    {
+      "id": 9,
+      "theme": "Neurologie",
+      "difficulte": 3,
+      "type": "ouverte",
+      "question": "Quels éléments du LCR orientent vers une méningite bactérienne ?",
+      "reponse_modele": "Liquide trouble ou purulent, nombreux éléments (polynucléaires neutrophiles), hyperprotéinorachie, hypoglycorachie (glycorachie basse par rapport à la glycémie).",
+      "points_cles": [
+        {
+          "idee": "Aspect trouble ou purulent",
+          "mots_cles": [
+            "trouble",
+            "purulent"
+          ]
+        },
+        {
+          "idee": "Hypercellularité à polynucléaires neutrophiles",
+          "mots_cles": [
+            "polynucleaire",
+            "neutrophile",
+            "cellules",
+            "elements"
+          ]
+        },
+        {
+          "idee": "Hyperprotéinorachie",
+          "mots_cles": [
+            "proteine",
+            "proteinorachie"
+          ]
+        },
+        {
+          "idee": "Hypoglycorachie",
+          "mots_cles": [
+            "glycorachie",
+            "glucose",
+            "sucre"
+          ]
+        }
+      ],
+      "explication": "Le tableau typique d'une méningite bactérienne associe un LCR trouble, riche en neutrophiles, avec protéines élevées et glucose abaissé."
+    },
+    {
+      "id": 10,
+      "theme": "Urgences",
+      "difficulte": 2,
+      "type": "qcm",
+      "question": "Quelle antibiothérapie probabiliste est débutée sans délai devant une méningite bactérienne suspectée chez l'adulte ?",
+      "options": [
+        "Une céphalosporine de 3e génération (ceftriaxone ou céfotaxime)",
+        "L'amoxicilline par voie orale seule",
+        "Un collyre antibiotique",
+        "Aucune avant les résultats de culture"
+      ],
+      "reponse": 0,
+      "explication": "Dans la méningite bactérienne suspectée, chaque heure compte : l'antibiothérapie probabiliste IV est débutée sans attendre les résultats, la ponction ne doit pas la retarder."
+    },
+    {
+      "id": 11,
+      "theme": "Urgences",
+      "difficulte": 1,
+      "type": "qcm",
+      "question": "Quel est le geste à faire chez un adulte inconscient qui respire normalement, après libération des voies aériennes ?",
+      "options": [
+        "Le placer en position latérale de sécurité",
+        "Lui donner à boire",
+        "Le laisser sur le dos sans surveillance",
+        "Le mettre debout"
+      ],
+      "reponse": 0,
+      "explication": "La position latérale de sécurité évite l'obstruction des voies aériennes et l'inhalation en attendant les secours."
+    },
+    {
+      "id": 12,
+      "theme": "Urgences",
+      "difficulte": 3,
+      "type": "ouverte",
+      "question": "Pourquoi ne faut-il pas redonner un sédatif à un patient dont la conscience fléchit, sans contrôle des voies aériennes ?",
+      "reponse_modele": "Le sédatif aggrave la baisse de conscience et la dépression respiratoire, masque l'évolution neurologique et expose à l'inhalation et à l'hypoxie.",
+      "points_cles": [
+        {
+          "idee": "Dépression respiratoire et hypoxie",
+          "mots_cles": [
+            "respiratoire",
+            "hypoxie",
+            "ventilation"
+          ]
+        },
+        {
+          "idee": "Masque la surveillance neurologique",
+          "mots_cles": [
+            "masque",
+            "surveillance",
+            "evolution"
+          ]
+        },
+        {
+          "idee": "Risque d'inhalation et d'obstruction des voies aériennes",
+          "mots_cles": [
+            "inhalation",
+            "voies aeriennes",
+            "obstruction"
+          ]
+        }
+      ],
+      "explication": "Chez un patient dont la conscience fléchit, la priorité est de protéger les voies aériennes et de chercher la cause, pas de sédater."
+    }
+  ]
+}
