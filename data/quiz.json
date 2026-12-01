@@ -1,0 +1,1711 @@
+{
+  "quiz": "Anatomie - Squelette, articulations, épaule",
+  "version": 1,
+  "theme": "Anatomie",
+  "_lisez_moi": "Chaque carte = une seule idée, avec jusqu'à 3 variantes de difficulté croissante: reconnaissance (qcm ou vrai_faux), trou, libre. L'appli choisit la variante selon la boîte Leitner (voir formats_par_boîte). Si une variante manque, prendre la plus proche. 'reponse' d'un qcm = index de l'option correcte (commence à 0). 'a_verifier' = à confirmer avec le cours. Fusion par 'id'.",
+  "formats_par_boite": {
+    "1": "reconnaissance",
+    "2": "trou",
+    "3": "trou",
+    "4": "libre",
+    "5": "libre"
+  },
+  "cartes": [
+    {
+      "id": 1,
+      "sous_theme": "Squelette",
+      "difficulte": 1,
+      "source": "Q1",
+      "lies": [],
+      "a_verifier": true,
+      "explication": "Le standard est 206 os chez l'adulte. Votre note indique 206 a 208 (variations, os sésamoïdes ou surnuméraires).",
+      "reconnaissance": {
+        "type": "qcm",
+        "question": "Combien d'os compte le corps humain adulte ?",
+        "options": [
+          "106",
+          "206",
+          "306"
+        ],
+        "reponse": 1
+      },
+      "trou": {
+        "texte": "Le corps humain adulte compte ____ os.",
+        "reponses": [
+          "206",
+          "206 a 208",
+          "206 à 208"
+        ]
+      },
+      "libre": {
+        "question": "Combien d'os contient le corps humain ?",
+        "reponse_modele": "206 a 208 os.",
+        "points_cles": [
+          {
+            "idee": "206 (a 208) os",
+            "mots_cles": [
+              "206",
+              "208"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "sous_theme": "Squelette",
+      "difficulte": 1,
+      "source": "Q2",
+      "lies": [
+        3
+      ],
+      "a_verifier": false,
+      "explication": "Quatre types d'os: longs, courts, plats et irréguliers.",
+      "reconnaissance": {
+        "type": "qcm",
+        "question": "Lequel de ces types n'existe PAS dans la classification des os du squelette ?",
+        "options": [
+          "Os longs",
+          "Os plats",
+          "Os ronds"
+        ],
+        "reponse": 2
+      },
+      "trou": {
+        "texte": "Os longs, os courts, os plats et os ____.",
+        "reponses": [
+          "irreguliers",
+          "irréguliers"
+        ]
+      },
+      "libre": {
+        "question": "Quels types d'os composent le squelette humain ?",
+        "reponse_modele": "Os longs, os courts, os plats, os irréguliers.",
+        "points_cles": [
+          {
+            "idee": "os longs",
+            "mots_cles": [
+              "long"
+            ]
+          },
+          {
+            "idee": "os courts",
+            "mots_cles": [
+              "court"
+            ]
+          },
+          {
+            "idee": "os plats",
+            "mots_cles": [
+              "plat"
+            ]
+          },
+          {
+            "idee": "os irréguliers",
+            "mots_cles": [
+              "irregulier",
+              "irrégulier"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "sous_theme": "Squelette",
+      "difficulte": 1,
+      "source": "Q3",
+      "lies": [
+        2
+      ],
+      "a_verifier": false,
+      "explication": "Un os long comprend deux épiphyses (extrémités), une diaphyse (le corps) et des métaphyses entre les deux.",
+      "reconnaissance": {
+        "type": "qcm",
+        "question": "Comment appelle-t-on le corps d'un os long ?",
+        "options": [
+          "Épiphyse",
+          "Diaphyse",
+          "Métaphyse"
+        ],
+        "reponse": 1
+      },
+      "trou": {
+        "texte": "Un os long comprend l'épiphyse, la ____ (le corps) et la métaphyse.",
+        "reponses": [
+          "diaphyse"
+        ]
+      },
+      "libre": {
+        "question": "Donnez les parties d'un os long.",
+        "reponse_modele": "Épiphyse, diaphyse (corps), métaphyse.",
+        "points_cles": [
+          {
+            "idee": "épiphyse",
+            "mots_cles": [
+              "epiphyse",
+              "épiphyse"
+            ]
+          },
+          {
+            "idee": "diaphyse (corps)",
+            "mots_cles": [
+              "diaphyse",
+              "corps"
+            ]
+          },
+          {
+            "idee": "métaphyse",
+            "mots_cles": [
+              "metaphyse",
+              "métaphyse"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "sous_theme": "Squelette",
+      "difficulte": 1,
+      "source": "Q4",
+      "lies": [
+        5,
+        6,
+        7
+      ],
+      "a_verifier": false,
+      "explication": "Fonction mécanique du squelette: soutenir les tissus mous et permettre la locomotion.",
+      "reconnaissance": {
+        "type": "qcm",
+        "question": "Quelle fonction du squelette est liée au soutien du corps et au déplacement ?",
+        "options": [
+          "Protection des viscères",
+          "Support des tissus mous et locomotion",
+          "Réserve minérale"
+        ],
+        "reponse": 1
+      },
+      "trou": {
+        "texte": "Le squelette assure le support des tissus mous et la ____.",
+        "reponses": [
+          "locomotion"
+        ]
+      },
+      "libre": {
+        "question": "Quel est le rôle du squelette pour les tissus mous et le mouvement ?",
+        "reponse_modele": "Il sert de support aux tissus mous et permet la locomotion.",
+        "points_cles": [
+          {
+            "idee": "support des tissus mous",
+            "mots_cles": [
+              "support",
+              "soutien",
+              "tissus mous"
+            ]
+          },
+          {
+            "idee": "locomotion",
+            "mots_cles": [
+              "locomotion",
+              "mouvement",
+              "deplacement",
+              "déplacement"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "sous_theme": "Squelette",
+      "difficulte": 1,
+      "source": "Q4",
+      "lies": [
+        4,
+        6,
+        7
+      ],
+      "a_verifier": false,
+      "explication": "Le squelette protège les organes fragiles: cerveau (crâne), cœur et poumons (cage thoracique), moelle (colonne).",
+      "reconnaissance": {
+        "type": "vrai_faux",
+        "affirmation": "Le squelette assure la protection des viscères.",
+        "reponse": true
+      },
+      "trou": {
+        "texte": "Le squelette assure la protection des ____.",
+        "reponses": [
+          "visceres",
+          "viscères",
+          "organes"
+        ]
+      },
+      "libre": {
+        "question": "Quel rôle le squelette joue-t-il vis-à-vis des organes ?",
+        "reponse_modele": "Il protège les viscères.",
+        "points_cles": [
+          {
+            "idee": "protection des viscères",
+            "mots_cles": [
+              "protection",
+              "proteger",
+              "protège",
+              "viscere",
+              "viscère",
+              "organe"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "sous_theme": "Squelette",
+      "difficulte": 1,
+      "source": "Q4",
+      "lies": [
+        4,
+        5,
+        7
+      ],
+      "a_verifier": false,
+      "explication": "Les os stockent des minéraux, notamment le calcium et le phosphore.",
+      "reconnaissance": {
+        "type": "qcm",
+        "question": "Le squelette est une réserve de quoi ?",
+        "options": [
+          "Réserve d'eau",
+          "Réserve minérale",
+          "Réserve de glycogène"
+        ],
+        "reponse": 1
+      },
+      "trou": {
+        "texte": "Le squelette est une réserve ____.",
+        "reponses": [
+          "minerale",
+          "minérale",
+          "mineraux",
+          "minéraux"
+        ]
+      },
+      "libre": {
+        "question": "Quel rôle le squelette joue-t-il pour les minéraux ?",
+        "reponse_modele": "Il constitue une réserve minérale.",
+        "points_cles": [
+          {
+            "idee": "réserve minérale",
+            "mots_cles": [
+              "reserve",
+              "réserve",
+              "mineral",
+              "minéral"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "sous_theme": "Squelette",
+      "difficulte": 1,
+      "source": "Q4",
+      "lies": [
+        4,
+        5,
+        6
+      ],
+      "a_verifier": false,
+      "explication": "La moelle osseuse rouge fabrique les cellules du sang: c'est la fonction hématopoïétique.",
+      "reconnaissance": {
+        "type": "qcm",
+        "question": "Quelle structure osseuse fabrique les cellules du sang ?",
+        "options": [
+          "Le périoste",
+          "La moelle hématopoïétique",
+          "Le cartilage"
+        ],
+        "reponse": 1
+      },
+      "trou": {
+        "texte": "Le squelette contient la moelle ____, qui fabrique les cellules du sang.",
+        "reponses": [
+          "hematopoietique",
+          "hématopoïétique",
+          "rouge"
+        ]
+      },
+      "libre": {
+        "question": "Quel rôle joue la moelle osseuse ?",
+        "reponse_modele": "La moelle hématopoïétique fabrique les cellules sanguines.",
+        "points_cles": [
+          {
+            "idee": "moelle hématopoïétique",
+            "mots_cles": [
+              "hematopoie",
+              "hématopoï",
+              "moelle",
+              "sang"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "sous_theme": "Squelette",
+      "difficulte": 2,
+      "source": "Q5",
+      "lies": [
+        9
+      ],
+      "a_verifier": false,
+      "explication": "Cinq parties: cervicale, thoracique, lombaire, sacrée, coccyx.",
+      "reconnaissance": {
+        "type": "qcm",
+        "question": "Laquelle de ces régions ne fait PAS partie de la colonne vertébrale ?",
+        "options": [
+          "Colonne lombaire",
+          "Colonne sacrée",
+          "Colonne pelvienne"
+        ],
+        "reponse": 2
+      },
+      "trou": {
+        "texte": "Colonne vertébrale: cervicale, ____, lombaire, sacrée et coccyx.",
+        "reponses": [
+          "thoracique",
+          "dorsale"
+        ]
+      },
+      "libre": {
+        "question": "Quelles sont les parties de la colonne vertébrale ?",
+        "reponse_modele": "Colonne cervicale, thoracique, lombaire, sacrée et coccyx.",
+        "points_cles": [
+          {
+            "idee": "cervicale",
+            "mots_cles": [
+              "cervical"
+            ]
+          },
+          {
+            "idee": "thoracique",
+            "mots_cles": [
+              "thoracique",
+              "dorsal"
+            ]
+          },
+          {
+            "idee": "lombaire",
+            "mots_cles": [
+              "lombaire"
+            ]
+          },
+          {
+            "idee": "sacrée",
+            "mots_cles": [
+              "sacre",
+              "sacré",
+              "sacrum"
+            ]
+          },
+          {
+            "idee": "coccyx",
+            "mots_cles": [
+              "coccyx"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "sous_theme": "Squelette",
+      "difficulte": 2,
+      "source": "Q5",
+      "lies": [
+        8
+      ],
+      "a_verifier": false,
+      "explication": "De haut en bas: cervicale, thoracique, lombaire, sacrée, coccyx.",
+      "reconnaissance": {
+        "type": "qcm",
+        "question": "Quelle partie de la colonne est la plus haute ?",
+        "options": [
+          "Cervicale",
+          "Lombaire",
+          "Sacrée"
+        ],
+        "reponse": 0
+      },
+      "trou": {
+        "texte": "De haut en bas: cervicale, thoracique, ____, sacrée, coccyx.",
+        "reponses": [
+          "lombaire"
+        ]
+      },
+      "libre": {
+        "question": "Citez dans l'ordre, de haut en bas, les parties de la colonne vertébrale.",
+        "reponse_modele": "Cervicale, thoracique, lombaire, sacrée, coccyx.",
+        "points_cles": [
+          {
+            "idee": "ordre correct",
+            "mots_cles": [
+              "cervical",
+              "thoracique",
+              "lombaire",
+              "sacr",
+              "coccyx"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 10,
+      "sous_theme": "Squelette",
+      "difficulte": 2,
+      "source": "Q6",
+      "lies": [
+        11
+      ],
+      "a_verifier": false,
+      "explication": "L'atlas (C1) porte le crâne et tourne autour de l'axis (C2).",
+      "reconnaissance": {
+        "type": "qcm",
+        "question": "Quelle vertèbre supporte le crâne ?",
+        "options": [
+          "L'atlas (C1)",
+          "L'axis (C2)",
+          "La vertèbre C7"
+        ],
+        "reponse": 0
+      },
+      "trou": {
+        "texte": "L'atlas (C1) supporte le ____ et tourne autour de l'axis.",
+        "reponses": [
+          "crane",
+          "crâne",
+          "tete",
+          "tête"
+        ]
+      },
+      "libre": {
+        "question": "Quel est le rôle de l'atlas (C1) ?",
+        "reponse_modele": "L'atlas supporte le crâne et tourne autour de l'axis.",
+        "points_cles": [
+          {
+            "idee": "supporte le crâne",
+            "mots_cles": [
+              "crane",
+              "crâne",
+              "tete",
+              "tête",
+              "supporte"
+            ]
+          },
+          {
+            "idee": "tourne autour de l'axis",
+            "mots_cles": [
+              "tourne",
+              "rotation",
+              "autour",
+              "axis"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 11,
+      "sous_theme": "Squelette",
+      "difficulte": 2,
+      "source": "Q7",
+      "lies": [
+        10
+      ],
+      "a_verifier": false,
+      "explication": "L'axis (C2) est le pivot autour duquel tournent l'atlas et la tête.",
+      "reconnaissance": {
+        "type": "qcm",
+        "question": "Quelle vertèbre sert de pivot à la rotation de la tête ?",
+        "options": [
+          "L'atlas (C1)",
+          "L'axis (C2)",
+          "La vertèbre C3"
+        ],
+        "reponse": 1
+      },
+      "trou": {
+        "texte": "L'axis (C2) est le pivot ____ de la rotation de l'atlas et de la tête.",
+        "reponses": [
+          "axial"
+        ]
+      },
+      "libre": {
+        "question": "Quel est le rôle de l'axis ?",
+        "reponse_modele": "L'axis est le pivot axial de la rotation de l'atlas et de la tête.",
+        "points_cles": [
+          {
+            "idee": "pivot",
+            "mots_cles": [
+              "pivot",
+              "axe"
+            ]
+          },
+          {
+            "idee": "rotation de l'atlas et de la tête",
+            "mots_cles": [
+              "rotation",
+              "atlas",
+              "tete",
+              "tête"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 12,
+      "sous_theme": "Épaule",
+      "difficulte": 2,
+      "source": "Q8",
+      "lies": [
+        13,
+        18,
+        19,
+        20
+      ],
+      "a_verifier": false,
+      "explication": "Coiffe des rotateurs: supra-épineux, infra-épineux, petit rond, subscapulaire. Le grand rond appartient à l'épaule mais pas à la coiffe.",
+      "reconnaissance": {
+        "type": "qcm",
+        "question": "Lequel de ces muscles ne fait PAS partie de la coiffe des rotateurs ?",
+        "options": [
+          "Supra-épineux",
+          "Grand rond",
+          "Subscapulaire"
+        ],
+        "reponse": 1
+      },
+      "trou": {
+        "texte": "Coiffe des rotateurs: supra-épineux, infra-épineux, petit rond et ____.",
+        "reponses": [
+          "subscapulaire",
+          "sous-scapulaire"
+        ]
+      },
+      "libre": {
+        "question": "Citez les muscles de la coiffe des rotateurs.",
+        "reponse_modele": "Supra-épineux, infra-épineux, petit rond, subscapulaire.",
+        "points_cles": [
+          {
+            "idee": "supra-épineux",
+            "mots_cles": [
+              "supra"
+            ]
+          },
+          {
+            "idee": "infra-épineux",
+            "mots_cles": [
+              "infra"
+            ]
+          },
+          {
+            "idee": "petit rond",
+            "mots_cles": [
+              "petit rond"
+            ]
+          },
+          {
+            "idee": "subscapulaire",
+            "mots_cles": [
+              "subscap",
+              "sous-scap"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 13,
+      "sous_theme": "Épaule",
+      "difficulte": 1,
+      "source": "Q8",
+      "lies": [
+        12,
+        18,
+        19,
+        20
+      ],
+      "a_verifier": false,
+      "explication": "La coiffe des rotateurs compte 4 muscles.",
+      "reconnaissance": {
+        "type": "qcm",
+        "question": "Combien de muscles forment la coiffe des rotateurs ?",
+        "options": [
+          "3",
+          "4",
+          "5"
+        ],
+        "reponse": 1
+      },
+      "trou": {
+        "texte": "La coiffe des rotateurs est formee de ____ muscles.",
+        "reponses": [
+          "4",
+          "quatre"
+        ]
+      },
+      "libre": {
+        "question": "Combien de muscles compte la coiffe des rotateurs, et lesquels ?",
+        "reponse_modele": "4 muscles: supra-épineux, infra-épineux, petit rond, subscapulaire.",
+        "points_cles": [
+          {
+            "idee": "4 muscles",
+            "mots_cles": [
+              "4",
+              "quatre"
+            ]
+          },
+          {
+            "idee": "les noms",
+            "mots_cles": [
+              "supra",
+              "infra",
+              "petit rond",
+              "subscap"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 14,
+      "sous_theme": "Articulations",
+      "difficulte": 1,
+      "source": "Q9",
+      "lies": [
+        15,
+        16
+      ],
+      "a_verifier": false,
+      "explication": "Une articulation est l'union de deux ou plusieurs os.",
+      "reconnaissance": {
+        "type": "qcm",
+        "question": "Qu'est-ce qu'une articulation ?",
+        "options": [
+          "L'union de deux ou plusieurs os",
+          "Le tissu qui relie un muscle à un os",
+          "La cavité interne d'un os"
+        ],
+        "reponse": 0
+      },
+      "trou": {
+        "texte": "Une articulation est l'union de deux ou plusieurs ____.",
+        "reponses": [
+          "os"
+        ]
+      },
+      "libre": {
+        "question": "Définissez une articulation.",
+        "reponse_modele": "C'est l'union de deux ou plusieurs os.",
+        "points_cles": [
+          {
+            "idee": "union",
+            "mots_cles": [
+              "union",
+              "jonction",
+              "relie",
+              "lien"
+            ]
+          },
+          {
+            "idee": "deux ou plusieurs os",
+            "mots_cles": [
+              "deux",
+              "plusieurs",
+              "os"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 15,
+      "sous_theme": "Articulations",
+      "difficulte": 2,
+      "source": "Q10",
+      "lies": [
+        14,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "a_verifier": false,
+      "explication": "Cinq parties: surface articulaire, disque articulaire/ménisque, capsule articulaire, ligaments périarticulaires, membrane synoviale.",
+      "reconnaissance": {
+        "type": "qcm",
+        "question": "Laquelle n'est PAS une partie d'une articulation ?",
+        "options": [
+          "Capsule articulaire",
+          "Membrane synoviale",
+          "Périoste"
+        ],
+        "reponse": 2
+      },
+      "trou": {
+        "texte": "Parties d'une articulation: surfaces articulaires, disque/ménisque, ____, ligaments périarticulaires, membrane synoviale.",
+        "reponses": [
+          "capsule articulaire",
+          "capsule"
+        ]
+      },
+      "libre": {
+        "question": "Quelles sont les parties d'une articulation ?",
+        "reponse_modele": "1) Surface articulaire 2) Disque articulaire / ménisque 3) Capsule articulaire 4) Ligaments périarticulaires 5) Membrane synoviale.",
+        "points_cles": [
+          {
+            "idee": "surface articulaire",
+            "mots_cles": [
+              "surface"
+            ]
+          },
+          {
+            "idee": "disque / ménisque",
+            "mots_cles": [
+              "disque",
+              "menisque",
+              "ménisque"
+            ]
+          },
+          {
+            "idee": "capsule",
+            "mots_cles": [
+              "capsule"
+            ]
+          },
+          {
+            "idee": "ligaments",
+            "mots_cles": [
+              "ligament"
+            ]
+          },
+          {
+            "idee": "membrane synoviale",
+            "mots_cles": [
+              "synovial"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 16,
+      "sous_theme": "Articulations",
+      "difficulte": 2,
+      "source": "Q11",
+      "lies": [
+        15,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "a_verifier": false,
+      "explication": "Coaptation = ajustement correct des surfaces l'une contre l'autre.",
+      "reconnaissance": {
+        "type": "qcm",
+        "question": "Quel est le rôle des surfaces articulaires ?",
+        "options": [
+          "La coaptation",
+          "La contention",
+          "Le glissement"
+        ],
+        "reponse": 0
+      },
+      "trou": {
+        "texte": "Les surfaces articulaires ont un rôle de ____.",
+        "reponses": [
+          "coaptation"
+        ]
+      },
+      "libre": {
+        "question": "Quel est le rôle des surfaces articulaires ?",
+        "reponse_modele": "Elles assurent la coaptation.",
+        "points_cles": [
+          {
+            "idee": "coaptation",
+            "mots_cles": [
+              "coaptation",
+              "ajust"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 17,
+      "sous_theme": "Articulations",
+      "difficulte": 2,
+      "source": "Q11",
+      "lies": [
+        15,
+        16,
+        18,
+        19,
+        20,
+        21
+      ],
+      "a_verifier": false,
+      "explication": "Le disque ou ménisque améliore la congruence: il comble l'écart entre des surfaces qui ne s'emboîtent pas parfaitement.",
+      "reconnaissance": {
+        "type": "qcm",
+        "question": "Quel est le rôle du disque articulaire ou ménisque ?",
+        "options": [
+          "Le glissement",
+          "La congruence",
+          "L'union"
+        ],
+        "reponse": 1
+      },
+      "trou": {
+        "texte": "Le disque articulaire (ménisque) a un rôle de ____.",
+        "reponses": [
+          "congruence"
+        ]
+      },
+      "libre": {
+        "question": "Quel est le rôle du disque articulaire / ménisque ?",
+        "reponse_modele": "Un rôle de congruence.",
+        "points_cles": [
+          {
+            "idee": "congruence",
+            "mots_cles": [
+              "congruence"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 18,
+      "sous_theme": "Articulations",
+      "difficulte": 2,
+      "source": "Q11",
+      "lies": [
+        15,
+        16,
+        17,
+        19,
+        20,
+        21
+      ],
+      "a_verifier": false,
+      "explication": "La capsule articulaire enveloppe l'articulation et unit les deux os.",
+      "reconnaissance": {
+        "type": "qcm",
+        "question": "Quel est le rôle de la capsule articulaire ?",
+        "options": [
+          "L'union",
+          "La coaptation",
+          "Le glissement"
+        ],
+        "reponse": 0
+      },
+      "trou": {
+        "texte": "La capsule articulaire a un rôle d'____.",
+        "reponses": [
+          "union"
+        ]
+      },
+      "libre": {
+        "question": "Quel est le rôle de la capsule articulaire ?",
+        "reponse_modele": "Un rôle d'union.",
+        "points_cles": [
+          {
+            "idee": "union",
+            "mots_cles": [
+              "union",
+              "unit"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 19,
+      "sous_theme": "Articulations",
+      "difficulte": 2,
+      "source": "Q11",
+      "lies": [
+        15,
+        16,
+        17,
+        18,
+        20,
+        21
+      ],
+      "a_verifier": false,
+      "explication": "Les ligaments maintiennent les os en place: c'est la fonction de contention.",
+      "reconnaissance": {
+        "type": "qcm",
+        "question": "Quelle est la fonction des ligaments ?",
+        "options": [
+          "Le glissement",
+          "La congruence",
+          "La contention"
+        ],
+        "reponse": 2
+      },
+      "trou": {
+        "texte": "Les ligaments ont une fonction de ____.",
+        "reponses": [
+          "contention"
+        ]
+      },
+      "libre": {
+        "question": "Quelle est la fonction des ligaments d'une articulation ?",
+        "reponse_modele": "Une fonction de contention.",
+        "points_cles": [
+          {
+            "idee": "contention",
+            "mots_cles": [
+              "contention",
+              "maintien",
+              "maintiennent"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 20,
+      "sous_theme": "Articulations",
+      "difficulte": 2,
+      "source": "Q11",
+      "lies": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        21
+      ],
+      "a_verifier": false,
+      "explication": "La membrane synoviale produit la synovie qui facilite le glissement des surfaces.",
+      "reconnaissance": {
+        "type": "qcm",
+        "question": "Quelle est la fonction de la membrane synoviale ?",
+        "options": [
+          "La contention",
+          "Le glissement",
+          "L'union"
+        ],
+        "reponse": 1
+      },
+      "trou": {
+        "texte": "La membrane synoviale a une fonction de ____.",
+        "reponses": [
+          "glissement"
+        ]
+      },
+      "libre": {
+        "question": "Quelle est la fonction de la membrane synoviale ?",
+        "reponse_modele": "Une fonction de glissement.",
+        "points_cles": [
+          {
+            "idee": "glissement",
+            "mots_cles": [
+              "glissement",
+              "glisse"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 21,
+      "sous_theme": "Articulations",
+      "difficulte": 3,
+      "source": "Q11",
+      "lies": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "a_verifier": false,
+      "explication": "Carte de synthèse: relier chaque partie d'articulation à son rôle.",
+      "association": {
+        "consigne": "Relie chaque partie d'articulation à son rôle.",
+        "paires": [
+          [
+            "Surfaces articulaires",
+            "Coaptation"
+          ],
+          [
+            "Disque / ménisque",
+            "Congruence"
+          ],
+          [
+            "Capsule articulaire",
+            "Union"
+          ],
+          [
+            "Ligaments",
+            "Contention"
+          ],
+          [
+            "Membrane synoviale",
+            "Glissement"
+          ]
+        ]
+      },
+      "libre": {
+        "question": "Donnez le rôle de chaque partie d'une articulation.",
+        "reponse_modele": "Surfaces: coaptation. Disque/ménisque: congruence. Capsule: union. Ligaments: contention. Membrane synoviale: glissement.",
+        "points_cles": [
+          {
+            "idee": "surfaces: coaptation",
+            "mots_cles": [
+              "coaptation"
+            ]
+          },
+          {
+            "idee": "disque: congruence",
+            "mots_cles": [
+              "congruence"
+            ]
+          },
+          {
+            "idee": "capsule: union",
+            "mots_cles": [
+              "union"
+            ]
+          },
+          {
+            "idee": "ligaments: contention",
+            "mots_cles": [
+              "contention"
+            ]
+          },
+          {
+            "idee": "synoviale: glissement",
+            "mots_cles": [
+              "glissement"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 22,
+      "sous_theme": "Membre inférieur",
+      "difficulte": 2,
+      "source": "Q12",
+      "lies": [
+        23,
+        24,
+        25,
+        26
+      ],
+      "a_verifier": false,
+      "explication": "Hanche (coxo-fémorale): ligaments ilio-fémoral, pubo-fémoral, ischio-fémoral et ligament de la tête fémorale. Le ligament croisé antérieur appartient au genou.",
+      "reconnaissance": {
+        "type": "qcm",
+        "question": "Lequel n'est PAS un ligament de l'articulation coxo-fémorale (hanche) ?",
+        "options": [
+          "Ilio-fémoral",
+          "Pubo-fémoral",
+          "Ligament croisé antérieur"
+        ],
+        "reponse": 2
+      },
+      "trou": {
+        "texte": "Ligaments de la hanche: ilio-fémoral, ____, ischio-fémoral et ligament de la tête fémorale.",
+        "reponses": [
+          "pubo-femoral",
+          "pubo femoral",
+          "pubofemoral"
+        ]
+      },
+      "libre": {
+        "question": "Citez les ligaments de l'articulation coxo-fémorale.",
+        "reponse_modele": "Ligament ilio-fémoral, pubo-fémoral, ischio-fémoral, ligament de la tête fémorale.",
+        "points_cles": [
+          {
+            "idee": "ilio-fémoral",
+            "mots_cles": [
+              "ilio"
+            ]
+          },
+          {
+            "idee": "pubo-fémoral",
+            "mots_cles": [
+              "pubo"
+            ]
+          },
+          {
+            "idee": "ischio-fémoral",
+            "mots_cles": [
+              "ischio"
+            ]
+          },
+          {
+            "idee": "ligament de la tête fémorale",
+            "mots_cles": [
+              "tete",
+              "tête"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 23,
+      "sous_theme": "Membre inférieur",
+      "difficulte": 2,
+      "source": "Q13",
+      "lies": [
+        22,
+        24,
+        25,
+        26
+      ],
+      "a_verifier": false,
+      "explication": "Le condyle est une extrémité articulaire arrondie qui s'emboîte dans un autre os.",
+      "reconnaissance": {
+        "type": "qcm",
+        "question": "Qu'est-ce qu'un condyle ?",
+        "options": [
+          "Une extrémité articulaire arrondie qui s'emboîte dans un autre os",
+          "Une cavité qui reçoit un tendon",
+          "Un relief osseux où s'insère un muscle"
+        ],
+        "reponse": 0
+      },
+      "trou": {
+        "texte": "Un condyle est une extrémité ____ arrondie d'un os qui s'emboîte dans un autre os.",
+        "reponses": [
+          "articulaire"
+        ]
+      },
+      "libre": {
+        "question": "Définissez un condyle.",
+        "reponse_modele": "Extrémité articulaire arrondie d'un os, qui s'emboîte dans un autre os pour former une articulation.",
+        "points_cles": [
+          {
+            "idee": "extrémité articulaire arrondie",
+            "mots_cles": [
+              "extremite",
+              "extrémité",
+              "arrondi",
+              "articulaire"
+            ]
+          },
+          {
+            "idee": "s'emboîte dans un autre os",
+            "mots_cles": [
+              "emboit",
+              "emboît",
+              "autre os"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 24,
+      "sous_theme": "Membre inférieur",
+      "difficulte": 2,
+      "source": "Q14",
+      "lies": [
+        22,
+        23,
+        25,
+        26
+      ],
+      "a_verifier": false,
+      "explication": "Extrémité proximale du fémur: la tête, le col et 2 trochanters.",
+      "reconnaissance": {
+        "type": "qcm",
+        "question": "Que comprend l'extrémité proximale du fémur ?",
+        "options": [
+          "La tête, le col et 2 trochanters",
+          "La trochlée et 2 condyles",
+          "3 faces et 3 bords"
+        ],
+        "reponse": 0
+      },
+      "trou": {
+        "texte": "Extrémité proximale du fémur: la tête, le col et ____ trochanters.",
+        "reponses": [
+          "2",
+          "deux"
+        ]
+      },
+      "libre": {
+        "question": "Quelles sont les parties de l'extrémité proximale du fémur ?",
+        "reponse_modele": "La tête, le col et 2 trochanters.",
+        "points_cles": [
+          {
+            "idee": "tête",
+            "mots_cles": [
+              "tete",
+              "tête"
+            ]
+          },
+          {
+            "idee": "col",
+            "mots_cles": [
+              "col"
+            ]
+          },
+          {
+            "idee": "2 trochanters",
+            "mots_cles": [
+              "trochanter",
+              "2",
+              "deux"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 25,
+      "sous_theme": "Membre inférieur",
+      "difficulte": 2,
+      "source": "Q14",
+      "lies": [
+        22,
+        23,
+        24,
+        26
+      ],
+      "a_verifier": false,
+      "explication": "Le corps (diaphyse) du fémur présente 3 faces et 3 bords.",
+      "reconnaissance": {
+        "type": "qcm",
+        "question": "Combien de faces présente le corps du fémur ?",
+        "options": [
+          "2",
+          "3",
+          "4"
+        ],
+        "reponse": 1
+      },
+      "trou": {
+        "texte": "Le corps du fémur présente 3 faces et ____ bords.",
+        "reponses": [
+          "3",
+          "trois"
+        ]
+      },
+      "libre": {
+        "question": "Que présente le corps du fémur ?",
+        "reponse_modele": "3 faces et 3 bords.",
+        "points_cles": [
+          {
+            "idee": "3 faces",
+            "mots_cles": [
+              "3 faces",
+              "trois faces"
+            ]
+          },
+          {
+            "idee": "3 bords",
+            "mots_cles": [
+              "3 bords",
+              "trois bords"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 26,
+      "sous_theme": "Membre inférieur",
+      "difficulte": 2,
+      "source": "Q14",
+      "lies": [
+        22,
+        23,
+        24,
+        25
+      ],
+      "a_verifier": false,
+      "explication": "Extrémité distale du fémur: la trochlée et 2 condyles (c'est là qu'on retrouve les condyles).",
+      "reconnaissance": {
+        "type": "qcm",
+        "question": "Que comprend l'extrémité distale du fémur ?",
+        "options": [
+          "La tête et le col",
+          "La trochlée et 2 condyles",
+          "2 trochanters"
+        ],
+        "reponse": 1
+      },
+      "trou": {
+        "texte": "Extrémité distale du fémur: la ____ et 2 condyles.",
+        "reponses": [
+          "trochlee",
+          "trochlée"
+        ]
+      },
+      "libre": {
+        "question": "Quelles sont les parties de l'extrémité distale du fémur ?",
+        "reponse_modele": "La trochlée et 2 condyles.",
+        "points_cles": [
+          {
+            "idee": "trochlée",
+            "mots_cles": [
+              "trochlee",
+              "trochlée"
+            ]
+          },
+          {
+            "idee": "2 condyles",
+            "mots_cles": [
+              "condyle",
+              "2",
+              "deux"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 27,
+      "sous_theme": "Membre inférieur",
+      "difficulte": 2,
+      "source": "Q15",
+      "lies": [
+        28
+      ],
+      "a_verifier": true,
+      "explication": "Articulations du membre inférieur: ceinture pelvienne, hanche, genou, tibio-fibulaires, pied. Détail de la ceinture pelvienne (sacro-iliaque et interpubienne) à confirmer avec le cours.",
+      "reconnaissance": {
+        "type": "qcm",
+        "question": "Laquelle n'est PAS une articulation du membre inférieur ?",
+        "options": [
+          "Articulation de la hanche",
+          "Articulation du genou",
+          "Articulation du coude"
+        ],
+        "reponse": 2
+      },
+      "trou": {
+        "texte": "Articulations du membre inférieur: ceinture pelvienne, hanche, ____, tibio-fibulaires et pied.",
+        "reponses": [
+          "genou"
+        ]
+      },
+      "libre": {
+        "question": "Citez les articulations du membre inférieur.",
+        "reponse_modele": "Ceinture pelvienne, articulation de la hanche, du genou, tibio-fibulaires, articulations du pied.",
+        "points_cles": [
+          {
+            "idee": "ceinture pelvienne",
+            "mots_cles": [
+              "pelvien",
+              "bassin"
+            ]
+          },
+          {
+            "idee": "hanche",
+            "mots_cles": [
+              "hanche",
+              "coxo"
+            ]
+          },
+          {
+            "idee": "genou",
+            "mots_cles": [
+              "genou"
+            ]
+          },
+          {
+            "idee": "tibio-fibulaires",
+            "mots_cles": [
+              "tibio",
+              "fibul"
+            ]
+          },
+          {
+            "idee": "pied",
+            "mots_cles": [
+              "pied"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 28,
+      "sous_theme": "Membre supérieur",
+      "difficulte": 2,
+      "source": "Q16",
+      "lies": [
+        27
+      ],
+      "a_verifier": false,
+      "explication": "Articulations du membre supérieur: ceinture scapulaire, scapulo-humérale, coude, radio-ulnaires, poignet, main.",
+      "reconnaissance": {
+        "type": "qcm",
+        "question": "Laquelle n'est PAS une articulation du membre supérieur ?",
+        "options": [
+          "Coude",
+          "Poignet",
+          "Genou"
+        ],
+        "reponse": 2
+      },
+      "trou": {
+        "texte": "Membre supérieur: ceinture scapulaire, scapulo-humérale, coude, radio-ulnaires, ____ et main.",
+        "reponses": [
+          "poignet"
+        ]
+      },
+      "libre": {
+        "question": "Citez les articulations du membre supérieur.",
+        "reponse_modele": "Ceinture scapulaire, scapulo-humérale, coude, articulations radio-ulnaires, poignet, main.",
+        "points_cles": [
+          {
+            "idee": "ceinture scapulaire",
+            "mots_cles": [
+              "ceinture",
+              "scapulaire"
+            ]
+          },
+          {
+            "idee": "scapulo-humérale",
+            "mots_cles": [
+              "scapulo",
+              "humeral",
+              "huméral"
+            ]
+          },
+          {
+            "idee": "coude",
+            "mots_cles": [
+              "coude"
+            ]
+          },
+          {
+            "idee": "radio-ulnaires",
+            "mots_cles": [
+              "radio",
+              "ulnaire"
+            ]
+          },
+          {
+            "idee": "poignet",
+            "mots_cles": [
+              "poignet"
+            ]
+          },
+          {
+            "idee": "main",
+            "mots_cles": [
+              "main"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 29,
+      "sous_theme": "Épaule",
+      "difficulte": 2,
+      "source": "Q17",
+      "lies": [
+        12,
+        13,
+        30,
+        31
+      ],
+      "a_verifier": false,
+      "explication": "La coiffe des rotateurs stabilise l'articulation de l'épaule et permet les mouvements du bras.",
+      "reconnaissance": {
+        "type": "qcm",
+        "question": "Quel est le rôle de la coiffe des rotateurs ?",
+        "options": [
+          "Stabiliser l'épaule et permettre les mouvements du bras",
+          "Fléchir le coude",
+          "Protéger le thorax"
+        ],
+        "reponse": 0
+      },
+      "trou": {
+        "texte": "La coiffe des rotateurs ____ l'articulation de l'épaule et permet les mouvements du bras.",
+        "reponses": [
+          "stabilise",
+          "renforce"
+        ]
+      },
+      "libre": {
+        "question": "Quel est le rôle de la coiffe des rotateurs ?",
+        "reponse_modele": "Elle stabilise l'articulation de l'épaule et permet les mouvements du bras.",
+        "points_cles": [
+          {
+            "idee": "stabilise l'épaule",
+            "mots_cles": [
+              "stabilis",
+              "epaule",
+              "épaule"
+            ]
+          },
+          {
+            "idee": "permet les mouvements du bras",
+            "mots_cles": [
+              "mouvement",
+              "bras"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 30,
+      "sous_theme": "Épaule",
+      "difficulte": 2,
+      "source": "Q18",
+      "lies": [
+        12,
+        13,
+        29,
+        31
+      ],
+      "a_verifier": false,
+      "explication": "Six muscles: deltoïde, supra-épineux, infra-épineux, petit rond, grand rond, subscapulaire.",
+      "reconnaissance": {
+        "type": "qcm",
+        "question": "Combien de muscles principaux compte l'épaule dans vos notes ?",
+        "options": [
+          "4",
+          "6",
+          "8"
+        ],
+        "reponse": 1
+      },
+      "trou": {
+        "texte": "Muscles de l'épaule: deltoïde, supra-épineux, infra-épineux, petit rond, ____ et subscapulaire.",
+        "reponses": [
+          "grand rond"
+        ]
+      },
+      "libre": {
+        "question": "Citez les muscles de l'épaule.",
+        "reponse_modele": "Deltoïde, supra-épineux, infra-épineux, petit rond, grand rond, subscapulaire.",
+        "points_cles": [
+          {
+            "idee": "deltoïde",
+            "mots_cles": [
+              "deltoide",
+              "deltoïde"
+            ]
+          },
+          {
+            "idee": "supra-épineux",
+            "mots_cles": [
+              "supra"
+            ]
+          },
+          {
+            "idee": "infra-épineux",
+            "mots_cles": [
+              "infra"
+            ]
+          },
+          {
+            "idee": "petit rond",
+            "mots_cles": [
+              "petit rond"
+            ]
+          },
+          {
+            "idee": "grand rond",
+            "mots_cles": [
+              "grand rond"
+            ]
+          },
+          {
+            "idee": "subscapulaire",
+            "mots_cles": [
+              "subscap",
+              "sous-scap"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 31,
+      "sous_theme": "Épaule",
+      "difficulte": 3,
+      "source": "Q18",
+      "lies": [
+        12,
+        29,
+        30
+      ],
+      "a_verifier": false,
+      "explication": "Plan 1: deltoïde. Plan 2: supra-épineux, infra-épineux, petit rond, grand rond. Plan 3: subscapulaire.",
+      "reconnaissance": {
+        "type": "qcm",
+        "question": "Quel muscle forme à lui seul le premier plan de l'épaule ?",
+        "options": [
+          "Le deltoïde",
+          "Le subscapulaire",
+          "Le grand rond"
+        ],
+        "reponse": 0
+      },
+      "trou": {
+        "texte": "Épaule en 3 plans: 1) deltoïde; 2) supra-épineux, infra-épineux, petit rond, grand rond; 3) ____.",
+        "reponses": [
+          "subscapulaire",
+          "sous-scapulaire"
+        ]
+      },
+      "libre": {
+        "question": "Répartissez les 6 muscles de l'épaule en 3 plans.",
+        "reponse_modele": "Plan 1: deltoïde. Plan 2: supra-épineux, infra-épineux, petit rond, grand rond. Plan 3: subscapulaire.",
+        "points_cles": [
+          {
+            "idee": "plan 1: deltoïde",
+            "mots_cles": [
+              "deltoide",
+              "deltoïde"
+            ]
+          },
+          {
+            "idee": "plan 2: 4 muscles",
+            "mots_cles": [
+              "supra",
+              "infra",
+              "petit rond",
+              "grand rond"
+            ]
+          },
+          {
+            "idee": "plan 3: subscapulaire",
+            "mots_cles": [
+              "subscap",
+              "sous-scap"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
