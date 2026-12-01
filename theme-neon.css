@@ -1,0 +1,118 @@
+/* MEDIC'S – style "Néon clinique". Actif seulement avec <html data-style="neon">.
+   Le style Classique (Duolingo) reste inchangé. Le style néon est toujours sombre. */
+:root[data-style="neon"] {
+  --neon-cyan: #22d3ee;
+  --neon-violet: #8b5cf6;
+  --neon-grad: linear-gradient(90deg, #22d3ee, #8b5cf6);
+  --emerald: #22d3ee; --emerald-dark: #0e7490; --emerald-light: rgba(34,211,238,.12);
+  --blue: #8b5cf6; --blue-dark: #6d28d9; --blue-light: rgba(139,92,246,.18);
+  --red: #f87171; --red-dark: #991b1b; --red-light: rgba(248,113,113,.14);
+  --amber: #fbbf24; --amber-light: rgba(251,191,36,.13);
+  --ink: #e6eaff; --muted: #9aa3d0; --line: rgba(160,180,255,.2);
+  --bg: #05060f; --card: rgba(255,255,255,.05);
+  --font: "Inter", "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+  --radius: 22px;
+  --page-bg: radial-gradient(circle at 12% 0%, #2a1659 0, transparent 42%), radial-gradient(circle at 100% 30%, #06344a 0, transparent 48%), #05060f;
+  --topbar-bg: rgba(5,6,15,.86);
+  --surface: rgba(255,255,255,.06); --surface-2: rgba(255,255,255,.04); --surface-3: rgba(255,255,255,.08);
+  --title: #67e8f9;
+  --good-text: #5eead4; --bad-text: #fca5a5; --warn-ink: #fcd34d; --good-ink: #a7f3d0;
+  --warn-soft: rgba(251,191,36,.08); --bad-soft: rgba(248,113,113,.08); --good-soft: rgba(34,211,238,.08);
+  --track: rgba(255,255,255,.1); --backdrop: rgba(2,3,10,.78);
+  color-scheme: dark;
+}
+:root[data-style="neon"] .theme-toggle:not(.dossier-btn):not(.menu-btn):not(.settings-gear) { display: none; }
+:root[data-style="neon"] body { font-weight: 500; }
+:root[data-style="neon"] h1, :root[data-style="neon"] h2, :root[data-style="neon"] h3,
+:root[data-style="neon"] .step-title, :root[data-style="neon"] .home-title, :root[data-style="neon"] .brand-name, :root[data-style="neon"] .score-value {
+  font-family: "Sora", var(--font); letter-spacing: -.01em;
+}
+
+/* Cartes en verre */
+:root[data-style="neon"] .card, :root[data-style="neon"] .overview, :root[data-style="neon"] .case-card, :root[data-style="neon"] .block {
+  background: linear-gradient(145deg, rgba(255,255,255,.09), rgba(255,255,255,.03));
+  border: 1px solid var(--line); box-shadow: none; backdrop-filter: blur(10px);
+}
+:root[data-style="neon"] .block.revealed { background: rgba(139,92,246,.15); border-color: rgba(139,92,246,.6); }
+:root[data-style="neon"] .vital { background: rgba(255,255,255,.05); border: 1px solid var(--line); }
+
+/* Barre du haut et suivi des étapes */
+:root[data-style="neon"] .topbar { border-bottom: 1px solid var(--line); }
+:root[data-style="neon"] .tracker .dot { background: rgba(255,255,255,.1); color: var(--muted); }
+:root[data-style="neon"] .tracker li.done .dot { background: var(--neon-cyan); color: #04040c; }
+:root[data-style="neon"] .tracker li.current .dot { background: var(--neon-grad); color: #04040c; box-shadow: 0 0 14px rgba(34,211,238,.7); }
+:root[data-style="neon"] .tracker li.current { color: var(--neon-cyan); }
+:root[data-style="neon"] .tracker li.done { color: var(--good-text); }
+:root[data-style="neon"] .score { background: rgba(255,255,255,.06); border: 1px solid var(--line); color: #c4b5fd; border-radius: 99px; }
+:root[data-style="neon"] .progress { background: rgba(255,255,255,.1); height: 4px; }
+:root[data-style="neon"] .progress-fill { background: var(--neon-grad); box-shadow: 0 0 10px var(--neon-cyan); }
+:root[data-style="neon"] .theme-toggle { background: rgba(255,255,255,.07); border: 1px solid var(--line); border-radius: 12px; color: var(--neon-cyan); }
+:root[data-style="neon"] .monitor { background: rgba(2,4,12,.9); border-top: 1px solid var(--line); }
+
+/* Boutons lumineux, sans effet 3D */
+:root[data-style="neon"] .btn { border-radius: 16px; font-weight: 700; box-shadow: none; }
+:root[data-style="neon"] .btn:active { transform: scale(.97); }
+:root[data-style="neon"] .btn-primary, :root[data-style="neon"] .btn-blue {
+  background: var(--neon-grad); color: #04040c; box-shadow: 0 0 26px rgba(34,211,238,.4);
+}
+:root[data-style="neon"] .btn-ghost { background: rgba(255,255,255,.06); color: var(--neon-cyan); border: 1px solid var(--line); box-shadow: none; }
+:root[data-style="neon"] .input { background: rgba(255,255,255,.06); border: 1px solid var(--line); border-radius: 16px; }
+:root[data-style="neon"] .input:focus { border-color: var(--neon-cyan); box-shadow: 0 0 0 3px rgba(34,211,238,.25); }
+:root[data-style="neon"] .tool-btn.active { background: var(--neon-grad); border-color: transparent; color: #04040c; box-shadow: 0 0 16px rgba(34,211,238,.5); }
+
+/* Bulles de discussion */
+:root[data-style="neon"] .msg { border-radius: 18px; }
+:root[data-style="neon"] .msg-sim { background: linear-gradient(145deg, rgba(255,255,255,.09), rgba(255,255,255,.03)); border: 1px solid var(--line); border-bottom-left-radius: 4px; }
+:root[data-style="neon"] .msg-student { background: var(--neon-grad); color: #04040c; font-weight: 600; box-shadow: 0 0 22px rgba(139,92,246,.4); border-bottom-right-radius: 4px; }
+:root[data-style="neon"] .msg-good, :root[data-style="neon"] .msg-warn, :root[data-style="neon"] .msg-danger, :root[data-style="neon"] .msg-hint { border-width: 1px; }
+
+/* Accueil */
+:root[data-style="neon"] .brand-name { background: var(--neon-grad); -webkit-background-clip: text; background-clip: text; color: transparent; letter-spacing: .06em; }
+:root[data-style="neon"] .home-title { font-size: 28px; font-weight: 700; }
+:root[data-style="neon"] .hero {
+  background: linear-gradient(145deg, rgba(255,255,255,.1), rgba(255,255,255,.03));
+  border: 1px solid rgba(160,180,255,.28); box-shadow: 0 0 50px rgba(139,92,246,.35); backdrop-filter: blur(10px);
+}
+:root[data-style="neon"] .hero-kicker { color: var(--neon-cyan); }
+:root[data-style="neon"] .hero-meta { color: var(--muted); }
+:root[data-style="neon"] .hero-btn { background: var(--neon-grad); color: #04040c; box-shadow: 0 0 26px rgba(34,211,238,.45); align-self: stretch; }
+:root[data-style="neon"] .tile, :root[data-style="neon"] .tile[class*="tone-"] {
+  background: linear-gradient(145deg, rgba(255,255,255,.09), rgba(255,255,255,.03));
+  border: 1px solid var(--line); border-bottom-width: 1px; color: var(--ink); backdrop-filter: blur(10px);
+}
+:root[data-style="neon"] .tile .tile-sub { color: var(--muted) !important; }
+:root[data-style="neon"] .tile-icon, :root[data-style="neon"] .tile-express:nth-child(n) .tile-icon { background: rgba(34,211,238,.13); color: var(--neon-cyan); }
+:root[data-style="neon"] .tile-express:nth-child(2) .tile-icon { background: rgba(139,92,246,.18); color: #c4b5fd; }
+:root[data-style="neon"] .tile-express:nth-child(3) .tile-icon { background: rgba(244,114,182,.15); color: #f9a8d4; }
+:root[data-style="neon"] .tile-service.is-soon { border-style: dashed; opacity: .7; }
+:root[data-style="neon"] .quiz-tile { box-shadow: 0 0 24px rgba(34,211,238,.18); }
+:root[data-style="neon"] .quiz-tile-badge { background: var(--neon-grad); color: #04040c; }
+:root[data-style="neon"] .home-section { font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: var(--neon-cyan); font-weight: 700; }
+
+/* Pastilles et titres */
+:root[data-style="neon"] .step-chip, :root[data-style="neon"] .badge { background: rgba(34,211,238,.12); color: var(--neon-cyan); border: 1px solid rgba(34,211,238,.3); }
+
+/* Fenêtre du dossier : reste un papier crème (document médical), seulement l'ombre change */
+:root[data-style="neon"] .dossier-paper { box-shadow: 0 0 60px rgba(139,92,246,.45); }
+
+/* Écran Réglages (les deux styles) */
+.settings-page { max-width: 760px; margin: 0 auto; padding: 18px 16px 40px; display: flex; flex-direction: column; gap: 14px; }
+.settings-page h1 { margin: 0; font-size: 26px; }
+.style-choices { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.style-choice {
+  font: inherit; text-align: left; cursor: pointer; padding: 10px; border-radius: 18px; color: var(--ink);
+  background: var(--surface); border: 2px solid var(--line); display: flex; flex-direction: column; gap: 8px;
+}
+.style-choice[aria-pressed="true"] { border-color: var(--blue); box-shadow: 0 0 0 3px var(--blue-light); }
+.style-choice .style-name { font-weight: 900; font-size: 15px; }
+.style-choice .style-sub { font-size: 12px; color: var(--muted); font-weight: 700; }
+.style-preview { height: 96px; border-radius: 12px; padding: 10px; display: flex; flex-direction: column; gap: 6px; justify-content: flex-end; overflow: hidden; }
+.style-preview i { display: block; height: 10px; border-radius: 6px; }
+.style-preview.p-classic { background: #ecfdf5; border: 2px solid #e5e7eb; }
+.style-preview.p-classic i:nth-child(1) { width: 70%; background: #1d4ed8; }
+.style-preview.p-classic i:nth-child(2) { width: 100%; height: 14px; background: #047857; box-shadow: 0 3px 0 #064e3b; }
+.style-preview.p-neon { background: radial-gradient(circle at 15% 0, #2a1659, transparent 55%), #05060f; border: 1px solid rgba(160,180,255,.3); }
+.style-preview.p-neon i:nth-child(1) { width: 70%; background: rgba(255,255,255,.18); }
+.style-preview.p-neon i:nth-child(2) { width: 100%; height: 14px; background: linear-gradient(90deg, #22d3ee, #8b5cf6); box-shadow: 0 0 14px rgba(34,211,238,.7); }
+.settings-note { margin: 0; color: var(--muted); font-weight: 700; font-size: 13px; line-height: 1.4; }
+.settings-gear { width: 36px; height: 36px; }
